@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Pawnshop.Api/Pawnshop.Api.csproj" />
+    <Project Path="src/Pawnshop.Application/Pawnshop.Application.csproj" />
+    <Project Path="src/Pawnshop.Demo/Pawnshop.Demo.csproj" />
+    <Project Path="src/Pawnshop.Domain/Pawnshop.Domain.csproj" />
+    <Project Path="src/Pawnshop.Infrastructure/Pawnshop.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Pawnshop.Tests/Pawnshop.Tests.csproj" />
+  </Folder>
+</Solution>
